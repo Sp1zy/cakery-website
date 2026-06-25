@@ -1340,7 +1340,9 @@ footer {
 @media screen and (max-width: 768px) {
     
     header {
+        display: flex;
         flex-direction: column; /* Stacks the logo on top, and nav menu below it */
+        align-items: center;
         gap: 15px;
         padding: 15px 10px;
         text-align: center;
