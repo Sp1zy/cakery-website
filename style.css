@@ -1375,3 +1375,44 @@ footer {
         font-weight: bold;
     }
 }
+
+/* ==========================================================================
+   SECTION CONTRACTION ENGINE (TIGHTER GAP MECHANICS)
+   ========================================================================== */
+
+/* 1. Tighten Desktop Layout Containers */
+.layout-container {
+    margin: 60px auto !important; /* Cut down from 120px to pull sections closer */
+}
+
+.section-header, .section-center-header {
+    margin-bottom: 32px !important; /* Cut down from 56px to pull content up to its title */
+}
+
+/* 2. Tighten Asymmetric and Feature Grid Gaps */
+.capabilities-asymmetric-grid,
+.service-grid,
+.triple-value-grid,
+.portfolio-grid {
+    margin-top: 24px !important; /* Cut down from 48px */
+    gap: 20px !important; /* Slightly crisper card nesting spacing */
+}
+
+/* 3. Universal Mobile Viewport Section Compactor */
+@media (max-width: 768px) {
+    .layout-container {
+        margin: 32px auto !important; /* Drastically reduces dead scrolling space on phones */
+    }
+    
+    .section-header, .section-center-header {
+        margin-bottom: 24px !important;
+    }
+
+    .capabilities-asymmetric-grid,
+    .service-grid,
+    .triple-value-grid,
+    .portfolio-grid,
+    [class*="-grid"] {
+        gap: 16px !important; /* Snug, clean mobile card grouping */
+    }
+}
